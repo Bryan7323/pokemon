@@ -1,0 +1,12 @@
+<h1>Pokédex</h1>
+
+<div class="pokemon-container">
+  <div class="pokemon-card" *ngFor="let p of pokemons">
+    <img
+      [src]="'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/' 
+      + getPokemonId(p.url) + '.png'"
+      alt="{{ p.name }}"
+    >
+    <p>{{ p.name | titlecase }}</p>
+  </div>
+</div>
